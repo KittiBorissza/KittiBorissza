@@ -4,11 +4,11 @@
 
 ## From “what is it?” to “I'm in.”
 
-I lead marketing campaigns and design and host live programmes for tech teams, founders and agencies.
+I speak tech. Since 2007, I have helped emerging technologies—from early social platforms, agricultural IoT and data science to Bitcoin, developer ecosystems and applied AI—find their audiences and reach adoption.
 
-I also build things: AI-assisted products, research tools, campaign prototypes and websites. This is where the work lives, not just where I talk about it.
+Today I work with AI as a team of junior specialists. I bring the brief, technical fluency, commercial judgement and quality control; the results are working prototypes, research tools, marketing workflows and client-owned websites. This is where that work lives.
 
-**[Portfolio ↗](https://kitti.borissza.com) · [How I work with AI ↗](https://kitti.borissza.com/ai/) · [LinkedIn ↗](https://www.linkedin.com/in/kittiborissza/) · [X ↗](https://x.com/kittiborissza)**
+**[Portfolio](https://kitti.borissza.com) · [Career record](https://kitti.borissza.com/career/) · [How I work with AI](https://kitti.borissza.com/ai/) · [LinkedIn](https://www.linkedin.com/in/kittiborissza/) · [X](https://x.com/kittiborissza)**
 
 <br clear="all">
 
@@ -21,7 +21,7 @@ I also build things: AI-assisted products, research tools, campaign prototypes a
 | Project | What it does |
 | :--- | :--- |
 | **[Stagefit](https://github.com/KittiBorissza/Stagefit)** · [Try it](https://kittiborissza.github.io/Stagefit/) | Speaker-facing MVP: find a conference, draft and improve a talk proposal through a guided interview. Local-first, optional on-device AI. |
-| **[CFP Coach](https://github.com/KittiBorissza/cfp-coach)** | The evidence-based proposal assessment toolkit behind Stagefit. Rubric design, deterministic checks and model benchmarking. MIT. |
+| **[CFP Coach](https://github.com/KittiBorissza/cfp-coach)** | The evidence-based proposal assessment toolkit behind Stagefit. Rubric design, deterministic checks and model benchmarking. MIT licence. |
 
 ### Marketing, strategy & proof of work
 
@@ -40,9 +40,9 @@ I also build things: AI-assisted products, research tools, campaign prototypes a
 
 ## A little context
 
-- **Web3:** developer ecosystem growth and adoption at Tezos; hackathons, partnerships and community programmes.
+- **Bitcoin and developer ecosystems:** Bitcoin communications and builder communities; developer adoption, hackathons and partner programmes at Tezos.
 - **Product & impact:** co-founded Climate Game On, an eight-country initiative with a mobile app and international campaign.
-- **Live programmes:** I host data and AI events, including Data Science Klub, Data Café and Compass AI & Tech Summit.
-- **How I build:** research, product thinking, UX, storytelling, AI-assisted development and iteration.
+- **Live programmes:** I facilitate Data Science Klub, created Data Café and hosted the English-language Data Stage at Compass AI & Tech Summit in Budapest (2026).
+- **How I work:** research, positioning, product ownership, marketing operations, peer learning, AI-augmented prototyping and handover.
 
 If you're building a tech product, growing a community or need someone to turn a complex idea into something people actually use, **[let's talk](https://kitti.borissza.com)**.
