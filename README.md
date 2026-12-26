@@ -27,7 +27,6 @@ Today I work with AI as a team of junior specialists. I bring the brief, technic
 
 | Project | What it does |
 | :--- | :--- |
-| **[The Patient Funnel](https://github.com/KittiBorissza/the-patient-funnel)** | Independent Bitcoin marketing concept: original creative, content calendar, funnel strategy and interactive media-budget modelling. |
 | **[My portfolio](https://github.com/KittiBorissza/kitti.borissza.com)** | An interactive career record, case studies, AI workflow demos and a role-fit tool for recruiters. |
 
 ### Websites & digital experiences
